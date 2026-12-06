@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "next/link"; 
 import { createClient } from "@/lib/supabase/client";
 import { useEffect, useState } from "react";
 
